@@ -66,6 +66,9 @@ h1 em, h2 em { font-style: italic; font-weight: 500; color: var(--orange-deep); 
 @keyframes draw { to { stroke-dashoffset: 0; } }
 .lede { font-size: 21px; color: var(--ink-soft); max-width: 34ch; margin: 0 0 30px; }
 .ctas { display: flex; flex-wrap: wrap; gap: 14px; }
+.namebar { display: flex; flex-wrap: wrap; gap: 12px; max-width: 520px; }
+.namebar input { flex: 1 1 220px; min-width: 0; font: 700 21px/1.2 var(--sans); padding: 13px 18px; border: 3px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); }
+.namebar .btn { padding: 15px 24px; font-size: 18px; }
 .facts { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 34px 0 0; padding: 0; list-style: none; font-size: 15px; color: var(--ink-soft); }
 .facts li::before { content: "\2713"; color: var(--orange-deep); font-weight: 700; margin-right: 8px; }
 .art { position: relative; height: 520px; }
