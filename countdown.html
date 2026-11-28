@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24 free Christmas puzzles, one a day: mazes, word searches and counting | Cobble &amp; Crane</title>
+<meta name="description" content="Open a garage door every day from December 1. Behind each one is a free Christmas maze, word search or counting puzzle to play on screen or print. No sign-up.">
+<link rel="canonical" href="https://cobbleandcrane.github.io/countdown.html">
+<meta property="og:title" content="24 free Christmas puzzles, one a day: mazes, word searches and counting | Cobble &amp; Crane">
+<meta property="og:description" content="Open a garage door every day from December 1. Behind each one is a free Christmas maze, word search or counting puzzle to play on screen or print. No sign-up.">
+<meta property="og:image" content="https://cobbleandcrane.github.io/img/share-garage.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fbf6ec">
+<meta name="google-site-verification" content="7WI6SArrwXxBO-Cf3N3VENtdAtcqzM4LnMP8GgTYRC8">
+<meta name="p:domain_verify" content="63d0c51237a76f96450e5154d28c8d77">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Andika:wght@400;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,500..700,0..100,0..1;1,9..144,500..700,0..100,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=7844">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="mark" href="./" aria-label="Cobble and Crane home"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="#1f2a44" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 37V9M17 37V9M12 33l5-5M12 27l5-5M12 21l5-5M12 15l5-5"/><path d="M5 9h31M14.5 9V3L5 9M14.5 3L36 9"/>
+<path d="M31 9v13"/></g><rect x="27.5" y="22" width="7" height="5" rx="1.5" fill="#e8743b" stroke="#1f2a44" stroke-width="2"/></svg><span>Cobble <i>&amp;</i> Crane</span></a>
+<nav class="nav" aria-label="Main"><a href="countdown.html">Puzzles</a><a href="./#shop">Shop</a><a href="guides.html">Guides</a><a href="free.html">Free pages</a><a href="./#books">Books</a><a href="./#about">About</a></nav>
+<a class="btn btn-ink" href="https://www.etsy.com/shop/CobbleandCrane" rel="noopener">Shop on Etsy</a>
+</div></header>
+<main id="main">
+<style>
+.gar{padding:44px 0 64px}
+.gar h1{font-size:clamp(38px,6vw,68px);margin:0 0 14px;max-width:16ch}
+.gar .lede{max-width:52ch;margin:0 0 20px}
+.gstat{font-size:19px;margin:0 0 18px;min-height:1.6em}
+.gstat b{font-family:var(--serif);font-weight:600}
+.gbtns{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+.gbtns.after{margin:24px 0 0}
+.gbtns[hidden]{display:none}
+.lot{--wall:#8c3f2c;background:#24304f;border-radius:22px;overflow:hidden;padding:56px clamp(10px,3vw,40px) 0;position:relative;
+  background-image:radial-gradient(#fff 1.4px,transparent 2px),radial-gradient(rgba(255,255,255,.7) 1px,transparent 1.7px);background-size:74px 92px,47px 61px;background-position:0 0,23px 31px}
+.roof{position:relative;height:54px;margin:0 -8px;background:#1b2440;border-radius:10px 10px 0 0}
+.roof svg{position:absolute;left:-1%;top:-16px;width:102%;height:34px}
+.roof span{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:var(--sun);font:600 clamp(15px,2.300vw,22px)/1 var(--serif);letter-spacing:.02em}
+.bays{background:var(--wall);background-image:linear-gradient(rgba(0,0,0,.16) 2px,transparent 2px),linear-gradient(90deg,rgba(0,0,0,.12) 2px,transparent 2px);background-size:100% 14px,28px 14px;
+  display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(10px,1.800vw,20px);padding:clamp(12px,2.400vw,28px)}
+.snowbank{height:40px;background:#f7fafc;margin:0 calc(-1*clamp(10px,3vw,40px));border-radius:50% 50% 0 0/26px 26px 0 0;position:relative;top:1px}
+.door{position:relative;aspect-ratio:1/1;border:4px solid #1b2440;border-bottom-width:6px;border-radius:6px 6px 0 0;padding:0;background:var(--sun-soft);overflow:hidden;cursor:pointer;font:inherit;color:var(--ink)}
+.door .in{position:absolute;inset:0;display:grid;place-items:center}
+.door .in svg{width:62%;height:62%}
+.door .sh{position:absolute;inset:0;display:grid;place-items:center;background:#cfc8ba;background-image:repeating-linear-gradient(#cfc8ba 0 13px,#b3ab9b 13px 15px);transition:transform .7s cubic-bezier(.5,0,.2,1);border-bottom:5px solid #7d766a}
+.door .sh b{font:600 clamp(22px,3.600vw,42px)/1 var(--serif);color:#1f2a44}
+.door.open .sh{transform:translateY(-84%)}
+.door.open .sh b{display:none}
+.door.today:not(.open){box-shadow:0 0 0 4px var(--sun),0 0 34px 8px rgba(255,214,102,.65)}
+.door.today:not(.open) .sh{background:#ffd666;background-image:repeating-linear-gradient(#ffd666 0 13px,#e8b93a 13px 15px)}
+.door.shut{cursor:not-allowed}
+.door.no{animation:rattle .35s}
+@keyframes rattle{25%{transform:translateX(-4px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
+.door .in .done{position:absolute;right:5px;bottom:5px;width:34%;height:34%;display:none}
+.door.solved .in .done{display:block}
+.door:focus-visible{outline:4px solid #fff;outline-offset:2px}
+#bay{border:0;padding:0;border-radius:22px;width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+#bay::backdrop{background:rgba(20,28,52,.78)}
+.bayin{padding:22px clamp(14px,4vw,34px) 26px}
+.bayhead{display:flex;gap:14px;align-items:flex-start;justify-content:space-between}
+.bayhead h2{font-size:clamp(26px,4.500vw,38px)}
+.bayhead button{flex:none;width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:none;font:700 22px/1 var(--sans);color:var(--ink);cursor:pointer}
+.bay p{margin:8px 0 14px}
+.who{color:var(--ink-soft);font-size:16px}
+#play{touch-action:none;user-select:none;-webkit-user-select:none}
+#play svg{display:block;width:100%;height:auto;max-height:62dvh;margin:0 auto;touch-action:none}
+.words{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:12px 0 0;padding:0;font-weight:700;letter-spacing:.04em}
+.words .hit{text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--orange);color:var(--ink-soft)}
+.qs{display:grid;gap:12px;margin-top:14px;touch-action:auto}
+.q{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.q>svg{width:44px!important;height:44px!important;margin:0!important;flex:none}
+.q div{display:flex;flex-wrap:wrap;gap:6px}
+.q button{min-width:44px;height:44px;border-radius:12px;border:2px solid var(--ink);background:#fff;font:700 18px/1 var(--sans);color:var(--ink);cursor:pointer}
+.q button.yes{background:#4e9a5b;color:#fff}
+.q button.off{opacity:.3}
+.win{font:600 24px/1.200 var(--serif);margin:14px 0 0!important;min-height:1.200em}
+.baybtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.baybtns .btn{padding:12px 18px;font-size:15px}
+.gfacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px 40px;padding:8px 0 30px}
+.gfacts h3{font-size:23px;margin-bottom:8px}
+.gfacts p{margin:0}
+#printable{display:none}
+@media (max-width:820px){.bays{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:520px){.q div{display:grid;grid-template-columns:repeat(5,1fr);flex:1}.q button{min-width:0}.bayin{padding:16px 12px 20px}.bays{grid-template-columns:repeat(3,1fr)}.lot{margin:0 -12px}}
+@media (prefers-reduced-motion:reduce){.door .sh{transition:none}.door.no{animation:none}}
+@media print{
+  body{background:#fff}
+  body>*:not(#printable){display:none!important}
+  #printable{display:block;color:#000}
+  #printable h2{font:700 26pt Andika,sans-serif;text-align:center;margin:0 0 4pt}
+  #printable p{font:13pt Andika,sans-serif;text-align:center;margin:0 0 12pt}
+  #printable>svg{display:block;width:6.600in;max-width:100%;height:auto;margin:0 auto}
+  #printable .words{justify-content:center;font:700 14pt Andika,sans-serif}
+  #printable .q{justify-content:center;font:700 16pt Andika,sans-serif;margin-top:10pt}
+  #printable .q svg{width:.5in;height:.5in}
+  #printable .foot{margin-top:16pt;font-size:10pt}
+  @page{size:letter;margin:.6in}
+}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-truck" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="13" width="22" height="14" rx="2" fill="#ffd666"/><path d="M24 17h8l6 6v4H24z" fill="#e8743b"/><path d="M27 19.5h4l3 3.5h-7z" fill="#dceaf6"/><circle cx="10" cy="29" r="4.6" fill="#1f2a44"/><circle cx="30" cy="29" r="4.6" fill="#1f2a44"/></g><circle cx="10" cy="29" r="1.6" fill="#fffdf8"/><circle cx="30" cy="29" r="1.6" fill="#fffdf8"/></symbol><symbol id="i-tree" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="17" y="30" width="6" height="7" fill="#9a6b43"/><path d="M20 6l8 10h-4l6 8h-4l6 7H8l6-7h-4l6-8h-4z" fill="#4e9a5b"/></g><circle cx="20" cy="5.5" r="2.6" fill="#ffd666" stroke="#1f2a44" stroke-width="1.6"/><circle cx="17" cy="20" r="1.7" fill="#d9433b"/><circle cx="24" cy="26" r="1.7" fill="#ffd666"/></symbol><symbol id="i-house" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="7" y="18" width="26" height="18" fill="#f4ecdd"/><path d="M3 20L20 5l17 15z" fill="#d9433b"/><rect x="17" y="25" width="7" height="11" fill="#9a6b43"/><rect x="26.5" y="23" width="4.5" height="5" fill="#ffd666"/></g></symbol><symbol id="i-gift" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="17" width="28" height="19" rx="1.5" fill="#d9433b"/><rect x="4" y="12" width="32" height="7" rx="1.5" fill="#e8625b"/><path d="M20 12v24" stroke="#ffd666" stroke-width="5"/><path d="M20 12c-8 0-9-8-4-8 3 0 4 5 4 8zm0 0c8 0 9-8 4-8-3 0-4 5-4 8z" fill="#ffd666"/></g></symbol><symbol id="i-star" viewBox="0 0 40 40"><path stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" d="M20 4l4.7 10.6L36 15.8l-8.600 7.600L30 35 20 29l-10 6 2.600-11.600L4 15.800l11.300-1.200z" fill="#ffd666"/></symbol><symbol id="i-snowman" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="20" cy="28" r="9.500" fill="#fffdf8"/><circle cx="20" cy="14.500" r="6.500" fill="#fffdf8"/><path d="M12.500 9h15M15.500 9V3.500h9V9" fill="#1f2a44"/><path d="M14.500 20.200c4 2 7 2 11 0" stroke="#d9433b" stroke-width="3.400"/></g><path d="M20 14.500l7 1.200-7 1.500z" fill="#e8743b"/><circle cx="17.600" cy="13" r="1.100" fill="#1f2a44"/><circle cx="22.400" cy="13" r="1.100" fill="#1f2a44"/><circle cx="20" cy="27" r="1.200" fill="#1f2a44"/><circle cx="20" cy="31.500" r="1.200" fill="#1f2a44"/></symbol><symbol id="i-bell" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><circle cx="20" cy="33" r="3" fill="#e8743b"/><path d="M6 31c4-3 4-8 4.500-13C11 11 15 7 20 7s9 4 9.500 11c.5 5 .5 10 4.500 13z" fill="#ffd666"/><circle cx="20" cy="5.500" r="2" fill="#ffd666"/></g></symbol><symbol id="i-mitten" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M11 30V14c0-9 14-9 14-1v6c2-5 8-4 8 0 0 4-5 6-8 11z" fill="#3f7fb5"/><rect x="9" y="29" width="18" height="7" rx="2.500" fill="#fffdf8"/></g></symbol><symbol id="i-cane" viewBox="0 0 40 40"><path d="M14 36V14c0-11 15-11 15 0v3" fill="none" stroke="#1f2a44" stroke-width="9" stroke-linecap="round"/><path d="M14 36V14c0-11 15-11 15 0v3" fill="none" stroke="#fffdf8" stroke-width="5.500" stroke-linecap="round"/><path d="M14 36V14c0-11 15-11 15 0v3" fill="none" stroke="#d9433b" stroke-width="5.500" stroke-dasharray="4.500 4.500"/></symbol><symbol id="i-cone" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M16 6h8l7 25H9z" fill="#e8743b"/><path d="M13.500 15h13l1.600 6H11.900z" fill="#fffdf8"/><rect x="5" y="30" width="30" height="5" rx="1.500" fill="#e8743b"/></g></symbol><symbol id="i-light" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><rect x="12" y="3" width="16" height="34" rx="4" fill="#3a3f4b"/></g><circle cx="20" cy="10" r="4.200" fill="#d9433b"/><circle cx="20" cy="20" r="4.200" fill="#ffd666"/><circle cx="20" cy="30" r="4.200" fill="#4e9a5b"/></symbol><symbol id="i-search" viewBox="0 0 40 40"><g stroke="#1f2a44" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"><circle cx="17" cy="17" r="10" fill="#fffdf8"/><path d="M25 25l9 9" stroke-width="4.500"/><path d="M13 17h8M17 13v8" stroke-width="2"/></g></symbol></defs></svg>
+<section class="gar"><div class="wrap">
+<h1>24 garage doors to Christmas</h1>
+<p class="lede">A new door rolls up every day in December. Behind each one is a puzzle to solve right here or print for the kitchen table.</p>
+<p class="gstat" id="stat" aria-live="polite">A new door opens every day from December 1.</p>
+<div class="gbtns" id="warm" hidden><button class="btn btn-sun" type="button" id="warmbtn">Try the warm-up puzzle</button></div>
+<div class="lot">
+<div class="roof"><svg viewBox="0 0 600 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12Q20 0 60 8T150 8T250 6T350 9T450 6T540 9T600 10V20q-14 12-30 0-18 14-36 1-20 13-44 0-24 15-50 0-22 14-48 1-30 14-58 0-24 14-50 0-28 14-56 0-24 14-50 0-26 14-54 0-24 13-50 0-30 13-74-2z" fill="#f7fafc"/></svg><span>Cobble &amp; Crane Garage</span></div>
+<div class="bays"><button class="door shut" type="button" data-n="1"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-house"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>1</b></span></button><button class="door shut" type="button" data-n="2"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-search"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>2</b></span></button><button class="door shut" type="button" data-n="3"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-tree"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>3</b></span></button><button class="door shut" type="button" data-n="4"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-snowman"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>4</b></span></button><button class="door shut" type="button" data-n="5"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-search"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>5</b></span></button><button class="door shut" type="button" data-n="6"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-mitten"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>6</b></span></button><button class="door shut" type="button" data-n="7"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-snowman"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>7</b></span></button><button class="door shut" type="button" data-n="8"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-search"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>8</b></span></button><button class="door shut" type="button" data-n="9"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-house"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>9</b></span></button><button class="door shut" type="button" data-n="10"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-search"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>10</b></span></button><button class="door shut" type="button" data-n="11"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-gift"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>11</b></span></button><button class="door shut" type="button" data-n="12"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-bell"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>12</b></span></button><button class="door shut" type="button" data-n="13"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-search"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>13</b></span></button><button class="door shut" type="button" data-n="14"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-star"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>14</b></span></button><button class="door shut" type="button" data-n="15"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-light"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>15</b></span></button><button class="door shut" type="button" data-n="16"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-search"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>16</b></span></button><button class="door shut" type="button" data-n="17"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-tree"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>17</b></span></button><button class="door shut" type="button" data-n="18"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-search"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>18</b></span></button><button class="door shut" type="button" data-n="19"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-cane"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>19</b></span></button><button class="door shut" type="button" data-n="20"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-light"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>20</b></span></button><button class="door shut" type="button" data-n="21"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-search"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>21</b></span></button><button class="door shut" type="button" data-n="22"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-tree"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>22</b></span></button><button class="door shut" type="button" data-n="23"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-star"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>23</b></span></button><button class="door shut" type="button" data-n="24"><span class="in" aria-hidden="true"><svg viewBox="0 0 40 40"><use href="#i-house"/></svg><svg class="done" viewBox="0 0 40 40"><use href="#i-star"/></svg></span><span class="sh" aria-hidden="true"><b>24</b></span></button></div>
+<div class="snowbank" aria-hidden="true"></div>
+</div>
+<div class="gbtns after"><a class="btn btn-ink" href="files/garage-reminder.ics">Add a daily reminder to my calendar</a>
+<button class="btn btn-line" type="button" id="share">Share the garage</button></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="gfacts">
+<div><h3>How it works</h3><p>One door opens each morning from December 1 to 24. Missed a day? Open doors stay open. A star shows up when a puzzle is solved.</p></div>
+<div><h3>Little kids and big kids</h3><p>Counting puzzles and small mazes suit ages 3 to 5. Word searches and the bigger mazes are for ages 6 and up, or a grown-up with a cup of cocoa.</p></div>
+<div><h3>Print any puzzle</h3><p>Open a door and choose Print. Each puzzle fits one page and prints fine in black and white, so classrooms can use them too.</p></div>
+<div><h3>Nothing to sign up for</h3><p>It's free, with no ads and no account. The stars are saved in your own browser and never sent to us.</p></div>
+</div>
+<div class="head"><div><h2>More for the holiday break</h2><p>Longer packs to print once and use all month. Sold on Etsy as instant downloads.</p></div></div>
+<div class="grid"><a class="card" href="https://www.etsy.com/listing/4622493777" rel="noopener" data-tags="christmas bundles"><img class="pic" src="img/xmas-bundle.webp" alt="Pages from The Christmas Bundle" loading="lazy" width="800" height="500"><div class="body"><h3>The Christmas Bundle</h3><p>Five Christmas packs in one download, for less than buying them one by one.</p><div class="meta"><span class="chip">Ages 3 to 5 &middot; 5 packs</span><span class="price">$8.99</span></div></div></a><a class="card" href="https://www.etsy.com/listing/4622491186" rel="noopener" data-tags="christmas"><img class="pic" src="img/advent.webp" alt="Pages from Christmas Countdown Cards" loading="lazy" width="800" height="500"><div class="body"><h3>Christmas Countdown Cards</h3><p>One simple, screen-free idea for every day of December, plus a countdown road to color.</p><div class="meta"><span class="chip">All ages &middot; 24 cards</span><span class="price">$2.99</span></div></div></a><a class="card" href="https://www.etsy.com/listing/4622499856" rel="noopener" data-tags="christmas"><img class="pic" src="img/giant-search.webp" alt="Pages from Giant Christmas Word Search" loading="lazy" width="800" height="500"><div class="body"><h3>Giant Christmas Word Search</h3><p>A 30 by 30 poster with 80 Christmas words. Tape it to the wall and let everyone hunt.</p><div class="meta"><span class="chip">Whole family &middot; Poster</span><span class="price">$2.99</span></div></div></a><a class="card" href="https://www.etsy.com/listing/4624332317" rel="noopener" data-tags="christmas"><img class="pic" src="img/xmas-games.webp" alt="Pages from Christmas Party Games" loading="lazy" width="800" height="500"><div class="body"><h3>Christmas Party Games</h3><p>24 games for the classroom party or family night, with 30 different picture bingo cards.</p><div class="meta"><span class="chip">Whole family &middot; 24 games</span><span class="price">$3.99</span></div></div></a></div>
+</div></section>
+</main>
+<dialog id="bay" aria-labelledby="title"><div class="bayin bay">
+<div class="bayhead"><h2 id="title"></h2><button type="button" id="close" aria-label="Close the door">&times;</button></div>
+<p><span id="ask"></span> <span class="who" id="who"></span></p>
+<div id="play"></div>
+<p class="win" id="win" aria-live="polite"></p>
+<div class="baybtns"><button class="btn btn-ink" type="button" id="print">Print</button><button class="btn btn-line" type="button" id="hint">Give me a hint</button><button class="btn btn-line" type="button" id="again">Start over</button></div>
+</div></dialog>
+<div id="printable" aria-hidden="true"></div>
+<script>
+const D = [{"n":0,"t":"maze","title":"Warm up the engine","ask":"Drive the truck through the snow to the traffic light.","who":"Ages 3 to 5","a":"truck","b":"light","cells":[[5,9,5,9,3,7],[12,12,12,10,1,5],[10,6,10,5,14,12],[9,1,5,12,9,4],[12,12,14,12,12,12],[14,10,3,2,6,10]]},{"n":1,"t":"maze","title":"Bring the tree home","ask":"Help the truck bring the Christmas tree home.","who":"Ages 3 to 5","a":"truck","b":"house","cells":[[5,9,3,3,1,5],[12,10,3,5,12,12],[12,11,3,6,12,14],[10,3,3,5,10,5],[9,1,7,10,5,12],[14,10,3,3,2,2]]},{"n":2,"t":"search","title":"Snow day","who":"Ages 6 and up","ask":"Find 8 words. They read across, down or on a slant.","grid":["MITTENGFSG","XCFCPUITVK","YDQCUAOUWP","PGLDOOPFZP","JIECBSRGHM","ELOVXANLVK","SCHHCOEOXV","NUDSFJRJWI","UHOPLOWVSG","XOJQICICLE"],"words":[["SNOW",[4,5],[7,8]],["MITTEN",[0,0],[0,5]],["SLED",[6,0],[3,3]],["SCARF",[7,3],[3,7]],["BOOTS",[4,4],[0,8]],["COCOA",[6,1],[2,5]],["ICICLE",[9,4],[9,9]],["PLOW",[8,3],[8,6]]]},{"n":3,"t":"count","title":"Count the trees","who":"Ages 3 to 5","ask":"Count each kind, then tap the number.","put":[["tree",244,249,12],["tree",341,56,13],["tree",563,350,1],["tree",258,149,-7],["tree",65,59,13],["star",556,149,12],["star",258,50,4],["star",359,248,11],["bell",264,351,-13],["bell",451,137,-12],["bell",347,147,3],["bell",462,44,1]],"q":{"tree":5,"star":3,"bell":4}},{"n":4,"t":"maze","title":"Plow the way","ask":"Help the truck find the snowman at the end of the road.","who":"Ages 3 to 5","a":"truck","b":"snowman","cells":[[3,5,9,1,3,3,5],[9,6,14,10,3,5,12],[12,9,3,5,9,6,12],[12,10,5,10,6,13,12],[10,5,12,9,1,6,12],[9,6,12,12,10,3,6],[10,3,6,10,3,3,3]]},{"n":5,"t":"search","title":"Cookie kitchen","who":"Ages 6 and up","ask":"Find 8 words. They read across, down or on a slant.","grid":["ZGUCOOKIEZ","ERIJFLOURV","GSCBKQFSSW","AIIUUOXSUR","GLNCPTXVGQ","RFGGDPTLAO","KMDHECJERJ","MILKBRTKRL","IHXOCOVENX","QGGHVWLIWB"],"words":[["COOKIE",[0,3],[0,8]],["FLOUR",[1,4],[1,8]],["SUGAR",[2,8],[6,8]],["OVEN",[8,5],[8,8]],["BUTTER",[2,3],[7,8]],["GINGER",[2,0],[7,5]],["MILK",[7,0],[7,3]],["ICING",[1,2],[5,2]]]},{"n":6,"t":"maze","title":"The lost mitten","ask":"Somebody dropped a mitten. Drive over and pick it up.","who":"Ages 3 to 5","a":"truck","b":"mitten","cells":[[3,3,3,3,5,11,3,5],[9,3,1,7,10,5,9,6],[10,5,10,3,3,6,10,5],[9,6,11,1,3,3,5,12],[10,5,9,6,9,3,6,12],[13,12,8,5,10,3,3,4],[8,6,14,12,9,5,9,6],[10,3,3,6,14,10,2,3]]},{"n":7,"t":"count","title":"Who's out in the snow?","who":"Ages 3 to 5","ask":"Count each kind, then tap the number.","put":[["snowman",255,257,14],["snowman",558,246,-7],["snowman",338,345,3],["snowman",441,250,-4],["mitten",39,138,-4],["mitten",63,235,-8],["mitten",338,244,3],["mitten",543,141,2],["mitten",53,43,-3],["mitten",143,245,-12],["cone",458,141,-1],["cone",547,59,-2],["cone",439,41,4]],"q":{"snowman":4,"mitten":6,"cone":3}},{"n":8,"t":"search","title":"Trim the tree","who":"Ages 6 and up","ask":"Find 8 words. They read across, down or on a slant.","grid":["ZMAPNCWNTN","VMHQFARSIQ","FHXKRTICNO","LIGHTSBASA","BSRIBBBNEZ","RATRQEODLD","UNPAFLNLJV","TGJIRLEEMY","AETHNMRVTZ","OLJLAEZULU"],"words":[["STAR",[4,1],[7,4]],["LIGHTS",[3,0],[3,5]],["TINSEL",[0,8],[5,8]],["ANGEL",[5,1],[9,1]],["BELL",[4,5],[7,5]],["RIBBON",[1,6],[6,6]],["PINE",[6,2],[9,5]],["CANDLE",[2,7],[7,7]]]},{"n":9,"t":"maze","title":"Special delivery","ask":"There's one gift left on the truck. Find the house.","who":"Ages 3 to 5","a":"gift","b":"house","cells":[[3,3,3,3,5,11,1,5],[11,1,3,5,12,9,6,12],[9,4,11,6,12,12,13,12],[12,14,9,3,6,12,12,12],[10,5,10,5,11,4,12,12],[9,0,7,10,3,6,12,12],[12,14,9,1,3,7,8,6],[10,3,6,10,3,3,2,3]]},{"n":10,"t":"search","title":"Road crew","who":"Ages 6 and up","ask":"Find 8 words. They read across, down or on a slant.","grid":["BXTXAQBKEQ","XKORNXSIGN","ZNWOULVSRS","MPOJECZCOX","DYJNXRKRLX","WIOKEHKALG","DCGDCWLNEH","YAAGOUCERL","ZOOLEPEYZY","LIPVORZSUW"],"words":[["TRUCK",[0,2],[4,6]],["CRANE",[3,7],[7,7]],["PLOW",[9,2],[6,5]],["CONE",[6,1],[3,4]],["DIGGER",[4,0],[9,5]],["SIGN",[1,6],[1,9]],["ROLLER",[2,8],[7,8]],["LOADER",[9,0],[4,5]]]},{"n":11,"t":"count","title":"Load the truck","who":"Ages 3 to 5","ask":"Count each kind, then tap the number.","put":[["gift",352,158,10],["gift",251,136,1],["gift",148,249,14],["gift",552,158,-13],["gift",252,54,8],["gift",266,332,1],["cane",63,251,-8],["cane",159,139,-12],["cane",244,251,-8],["cane",464,352,14],["cane",355,356,13],["truck",66,156,-8],["truck",360,258,-8]],"q":{"gift":6,"cane":5,"truck":2}},{"n":12,"t":"maze","title":"Ring the bell","ask":"Find the way to the big bell in town.","who":"Ages 4 to 7","a":"truck","b":"bell","cells":[[3,3,5,11,3,3,1,3,5],[13,9,6,9,3,5,12,13,12],[8,6,11,4,9,6,12,8,6],[10,3,3,6,10,3,6,12,13],[9,3,7,9,1,3,5,10,4],[8,3,3,6,10,5,12,9,6],[10,5,9,5,9,6,12,12,13],[13,12,12,12,10,5,14,12,12],[10,2,6,10,7,10,3,2,2]]},{"n":13,"t":"search","title":"Snowy animals","who":"Ages 6 and up","ask":"Find 8 words. They read across, down or on a slant.","grid":["UTABBFITSU","BYTCLRGOWL","TKVODALBEU","KEWHXBVEMP","WYMEWBECBD","YXTORIGJFR","SEIBOTQBHO","FEOGUSDEJB","HOAERJEAEI","KPXLROXRMN"],"words":[["OWL",[1,7],[1,9]],["FOX",[7,0],[9,2]],["BEAR",[6,7],[9,7]],["RABBIT",[1,5],[6,5]],["MOOSE",[4,2],[8,6]],["ROBIN",[5,9],[9,9]],["WOLF",[3,2],[0,5]],["SEAL",[6,0],[9,3]]]},{"n":14,"t":"maze","title":"Follow the star","ask":"Find the road that leads to the star.","who":"Ages 6 and up","a":"truck","b":"star","cells":[[5,9,5,11,1,5,11,1,3,5],[10,6,10,3,6,10,3,6,9,6],[9,3,3,1,7,9,1,7,10,5],[12,9,5,10,3,6,10,3,3,6],[10,6,12,9,3,3,5,9,3,7],[9,5,10,6,9,3,6,10,3,5],[12,8,3,5,10,5,9,3,5,12],[12,12,11,2,7,12,12,11,4,12],[12,12,9,3,3,6,10,5,12,12],[14,10,2,3,3,3,3,6,10,2]]},{"n":15,"t":"count","title":"Lights and bells","who":"Ages 3 to 5","ask":"Count each kind, then tap the number.","put":[["light",350,136,8],["light",238,332,-1],["light",349,51,-6],["light",546,49,4],["bell",54,350,-8],["bell",65,61,-2],["bell",51,143,-13],["bell",444,39,-3],["bell",245,251,6],["bell",151,247,12],["bell",251,59,7],["star",356,256,2],["star",241,137,5],["star",542,159,-14],["star",451,356,-8],["star",160,48,-10]],"q":{"light":4,"bell":7,"star":5}},{"n":16,"t":"search","title":"Christmas music","who":"Ages 6 and up","ask":"Find 8 words. They read across, down or on a slant.","grid":["OGNMLXHARP","BWUTLAWHML","ZRBELLIFVX","DYBSYSKLJM","VIOLINOUED","CWYALRBTBA","HTUKAGEEWW","ONUCSVNDRD","IWZTQQERVI","RETRGSONGL"],"words":[["BELL",[2,2],[2,5]],["SONG",[9,5],[9,8]],["CAROL",[7,3],[3,7]],["CHOIR",[5,0],[9,0]],["DRUM",[3,0],[0,3]],["FLUTE",[2,7],[6,7]],["HARP",[0,6],[0,9]],["VIOLIN",[4,0],[4,5]]]},{"n":17,"t":"maze","title":"Cones ahead","ask":"The road is closed! Find the way around to the tree.","who":"Ages 4 to 7","a":"cone","b":"tree","cells":[[5,11,1,3,3,3,5,9,5],[10,5,12,11,1,3,6,12,12],[13,12,8,5,10,5,11,4,12],[8,6,12,10,5,10,5,12,12],[12,11,2,5,10,5,12,14,12],[10,5,9,2,7,12,10,5,12],[9,6,12,9,3,6,9,6,12],[10,5,14,10,5,13,12,9,4],[11,2,3,3,6,10,2,6,10]]},{"n":18,"t":"search","title":"Under the tree","who":"Ages 6 and up","ask":"Find 8 words. They read across, down or on a slant.","grid":["PHGTKMFDNT","DTFOFEIOWR","ILOCLISILA","KBSZPKLLDI","YRZNCWAAON","WUWONBTOLS","PCLXCTSNLL","ZBXQNGANQF","MROBOTVRMV","FZKITEBFGB"],"words":[["BOOK",[3,1],[0,4]],["BALL",[5,5],[2,8]],["DOLL",[3,8],[6,8]],["PUZZLE",[6,0],[1,5]],["TRAIN",[0,9],[4,9]],["BLOCKS",[7,1],[2,6]],["KITE",[9,2],[9,5]],["ROBOT",[8,1],[8,5]]]},{"n":19,"t":"count","title":"Candy cane count","who":"Ages 3 to 5","ask":"Count each kind, then tap the number.","put":[["cane",363,154,-6],["cane",560,352,-4],["cane",340,44,-2],["cane",466,57,-8],["cane",158,59,11],["cane",59,234,1],["cane",538,246,-11],["cane",466,142,11],["gift",248,146,-7],["gift",241,339,2],["gift",51,348,4],["gift",342,234,11],["gift",141,340,8],["mitten",450,344,3],["mitten",359,334,-12],["mitten",142,254,8],["mitten",263,48,-3]],"q":{"cane":8,"gift":5,"mitten":4}},{"n":20,"t":"maze","title":"Snowy detour","ask":"The plow is stuck behind the snowman. Find the way to the light.","who":"Ages 6 and up","a":"snowman","b":"light","cells":[[3,5,11,3,1,1,5,9,5,13],[13,10,3,5,12,12,10,6,10,4],[8,3,5,12,12,10,5,9,5,14],[8,5,12,12,12,13,12,12,10,5],[14,12,12,12,8,6,10,4,13,12],[9,6,14,12,14,9,5,10,4,12],[8,3,5,10,3,6,10,5,14,12],[12,13,10,3,3,3,5,12,9,4],[12,8,5,9,3,3,6,10,6,12],[10,6,14,10,3,3,3,3,3,2]]},{"n":21,"t":"search","title":"Christmas Eve","who":"Ages 6 and up","ask":"Find 8 words. They read across, down or on a slant.","grid":["ACHIMNEYIM","FLDQRHBCLA","MSXOGLSTAR","XENIUVEMDL","MEEUONJOCL","RLZCDQUIET","SEQFTOTATM","PAJAMASVPI","LNNIGHTFFL","BEOSANTAWK"],"words":[["SANTA",[9,3],[9,7]],["SLEIGH",[6,0],[1,5]],["CHIMNEY",[0,1],[0,7]],["MILK",[6,9],[9,9]],["NIGHT",[8,2],[8,6]],["PAJAMAS",[7,0],[7,6]],["QUIET",[5,5],[5,9]],["STAR",[2,6],[2,9]]]},{"n":22,"t":"maze","title":"Almost there","ask":"Two more sleeps. Get the gifts to the tree.","who":"Ages 6 and up","a":"gift","b":"tree","cells":[[3,5,11,3,3,1,5,9,3,5],[13,10,3,5,9,6,12,8,7,12],[8,5,9,6,10,5,14,12,9,4],[12,12,10,3,5,12,9,6,12,12],[12,10,5,9,6,10,4,9,6,14],[12,13,10,6,9,5,14,10,3,5],[10,2,5,9,6,10,3,3,3,4],[9,5,12,12,9,3,5,9,3,6],[12,10,6,12,8,5,14,10,3,5],[10,3,3,6,14,10,3,3,3,2]]},{"n":23,"t":"count","title":"One more sleep","who":"Ages 3 to 5","ask":"Count each kind, then tap the number.","put":[["star",465,242,-14],["star",41,258,9],["star",360,144,-8],["star",144,257,-10],["star",345,243,-13],["star",460,38,-6],["star",458,159,7],["star",63,46,-8],["star",256,350,-2],["tree",260,62,14],["tree",544,253,-10],["tree",563,156,-13],["tree",57,339,-14],["tree",342,38,-2],["tree",143,52,3],["gift",256,251,-1],["gift",347,351,7],["gift",252,138,0],["gift",153,156,-13],["gift",566,47,3],["gift",451,348,-12],["gift",40,160,-1]],"q":{"star":9,"tree":6,"gift":7}},{"n":24,"t":"maze","title":"The last stop","ask":"It's Christmas Eve. One more road, and the crew is home.","who":"Ages 6 and up","a":"truck","b":"house","cells":[[3,5,9,3,5,11,3,1,3,1,7],[13,10,6,13,10,3,5,10,5,10,5],[8,3,3,4,9,5,10,5,12,13,12],[12,11,3,6,12,10,3,6,10,6,12],[8,5,9,3,6,9,1,3,5,9,4],[12,10,6,13,9,6,12,9,6,12,12],[10,3,5,10,2,5,12,10,5,12,12],[9,7,10,5,11,6,12,9,6,12,12],[12,9,5,10,3,3,6,10,5,12,14],[12,12,10,5,9,5,9,3,6,10,5],[10,2,7,10,6,10,2,3,3,3,2]]}], YEAR = 2026, KEY = 'garage' + YEAR;
+const ns = 'http://www.w3.org/2000/svg', $ = id => document.getElementById(id);
+const el = (t, a, p) => { const x = document.createElementNS(ns, t); for (const k in a) x.setAttribute(k, a[k]); if (p) p.appendChild(x); return x; };
+const icon = (name, x, y, s, p, rot) => el('use', { href: '#i-' + name, x: x - s / 2, y: y - s / 2, width: s, height: s, ...(rot ? { transform: `rotate(${rot} ${x} ${y})` } : {}) }, p);
+let saved = { open: [], solved: [] };
+try { saved = { ...saved, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch (e) {}
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {} };
+const add = (list, n) => { if (!saved[list].includes(n)) { saved[list].push(n); keep(); } };
+function openTo() {                       // how many doors are open: none before Dec 1, all from Dec 24 on
+  const q = new URLSearchParams(location.search).get('day');   // ?day=12 is for checking the page before that day
+  if (q !== null && q !== '') return Math.max(0, Math.min(24, +q || 0));
+  const now = new Date(), start = new Date(YEAR, 11, 1);
+  return now < start ? 0 : Math.min(24, Math.floor((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - start) / 864e5 + 1.01));
+}
+const dayName = n => new Date(YEAR, 11, n).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+const inside = d => d.t === 'maze' ? d.b : d.t === 'search' ? 'search' : Object.keys(d.q)[0];
+const kind = { maze: 'a maze', search: 'a word search', count: 'a counting puzzle' };
+let current = null, last = 0;
+
+function refresh() {
+  const to = openTo();
+  document.querySelectorAll('.door').forEach(b => {
+    const n = +b.dataset.n, can = n <= to, op = can && saved.open.includes(n), done = saved.solved.includes(n);
+    b.className = 'door' + (op ? ' open' : '') + (can ? '' : ' shut') + (n === to ? ' today' : '') + (done ? ' solved' : '');
+    b.setAttribute('aria-label', can ? `Door ${n}, ${kind[D[n].t]}${done ? ', solved' : n === to ? ', new today' : ''}` : `Door ${n}, opens ${dayName(n)}`);
+  });
+  const solved = saved.solved.filter(n => n > 0).length;
+  $('warm').hidden = to > 0;
+  $('stat').innerHTML = to === 0 ? `The first door rolls up on <b>${dayName(1)}</b>. Until then, try the warm-up.`
+    : to < 24 ? `<b>Door ${to}</b> is open today. ${solved ? `You've solved ${solved} of ${to}.` : 'Tap it to roll it up.'}`
+    : `All <b>24 doors</b> are open. ${solved ? `You've solved ${solved}.` : 'Start anywhere.'}`;
+}
+function tap(n, b) {
+  if (n > openTo()) {
+    b.classList.remove('no'); void b.offsetWidth; b.classList.add('no');
+    $('stat').innerHTML = `Door ${n} opens on <b>${dayName(n)}</b>.`;
+    return;
+  }
+  const fresh = !saved.open.includes(n); add('open', n); refresh();
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  setTimeout(() => show(n), fresh && !calm ? 750 : 0);
+}
+
+function show(n) {
+  const d = D[n]; current = d; last = n;
+  $('title').textContent = d.title; $('ask').textContent = d.ask; $('who').textContent = d.who; $('win').textContent = '';
+  $('hint').hidden = d.t === 'count';
+  $('play').innerHTML = '';
+  ({ maze: playMaze, search: playSearch, count: playCount })[d.t](d);
+  if (!$('bay').open) $('bay').showModal();
+  $('bay').scrollTop = 0;
+}
+function win() {
+  add('solved', current.n); refresh();
+  const to = openTo();
+  $('win').textContent = current.n === 24 ? 'You did it! Merry Christmas from the road crew.'
+    : current.n === 0 ? `Solved! Come back ${dayName(1)} for door 1.`
+    : to < 24 && current.n === to ? `Solved! Door ${to + 1} opens tomorrow.` : 'Solved! Your star is on the door.';
+  $('win').scrollIntoView({ block: 'nearest' });
+}
+
+// mazes: 1 N, 2 S, 4 E, 8 W
+const DIR = { ArrowUp: [-1, 0, 1], ArrowDown: [1, 0, 2], ArrowRight: [0, 1, 4], ArrowLeft: [0, -1, 8] };
+function drawMaze(d, p) {
+  const N = d.cells.length, C = 60, svg = el('svg', { viewBox: `-34 -10 ${N * C + 68} ${N * C + 20}` }, p);
+  el('rect', { x: 0, y: 0, width: N * C, height: N * C, fill: '#fff' }, svg);
+  const roads = el('g', {}, svg);
+  let path = '';
+  d.cells.forEach((row, r) => row.forEach((w, c) => {
+    const x = c * C, y = r * C;
+    if (w & 1) path += `M${x} ${y}h${C}`; if (w & 8) path += `M${x} ${y}v${C}`;
+    if (r === N - 1 && w & 2) path += `M${x} ${y + C}h${C}`; if (c === N - 1 && w & 4) path += `M${x + C} ${y}v${C}`;
+  }));
+  el('path', { d: path, fill: 'none', stroke: '#1f2a44', 'stroke-width': 6, 'stroke-linecap': 'round' }, svg);
+  icon(d.b, (N - 1) * C + C / 2, (N - 1) * C + C / 2, 46, svg);
+  return { svg, roads, N, C };
+}
+function route(d) {                       // breadth-first: a perfect maze has one way through
+  const N = d.cells.length, from = { 0: -1 }, q = [0];
+  for (const k of q) for (const [dr, dc, bit] of Object.values(DIR)) {
+    const r = Math.floor(k / N), c = k % N, t = (r + dr) * N + c + dc;
+    if (!(d.cells[r][c] & bit) && r + dr >= 0 && r + dr < N && c + dc >= 0 && c + dc < N && !(t in from)) { from[t] = k; q.push(t); }
+  }
+  const out = []; for (let k = N * N - 1; k !== -1; k = from[k]) out.unshift([Math.floor(k / N), k % N]);
+  return out;
+}
+function playMaze(d) {
+  const { svg, roads, N, C } = drawMaze(d, $('play')), at = v => v * C + C / 2;
+  svg.setAttribute('tabindex', '0'); svg.setAttribute('role', 'application'); svg.setAttribute('aria-label', d.ask + ' Drag the picture or use the arrow keys.');
+  let path = [[0, 0]], drag = false, done = false;
+  const line = el('path', { fill: 'none', stroke: '#ffd666', 'stroke-width': 24, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, roads);
+  const head = icon(d.a, at(0), at(0), 48, svg);
+  function paint() {
+    line.setAttribute('d', 'M' + path.map(([r, c]) => at(c) + ' ' + at(r)).join('L') + (path.length < 2 ? 'h.1' : ''));
+    const [r, c] = path[path.length - 1];
+    head.setAttribute('x', at(c) - 24); head.setAttribute('y', at(r) - 24);
+    if (!done && r === N - 1 && c === N - 1) { done = true; win(); }
+  }
+  function step(dr, dc, bit) {
+    const [r, c] = path[path.length - 1];
+    if (d.cells[r][c] & bit || r + dr < 0 || r + dr >= N || c + dc < 0 || c + dc >= N) return false;
+    const prev = path[path.length - 2];
+    if (prev && prev[0] === r + dr && prev[1] === c + dc) path.pop(); else path.push([r + dr, c + dc]);
+    return true;
+  }
+  function toward(e) {                    // follow the finger: walk along open cells in a straight line toward it
+    const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+    const tr = Math.max(0, Math.min(N - 1, Math.floor(pt.y / C))), tc = Math.max(0, Math.min(N - 1, Math.floor(pt.x / C)));
+    const back = path.findIndex(([r, c]) => r === tr && c === tc);
+    if (back >= 0) { path.length = back + 1; paint(); return; }   // sliding back along the road undoes it
+    for (let i = 0; i < N * 2; i++) {
+      const [r, c] = path[path.length - 1];
+      if (r === tr && c === tc) break;
+      if (r !== tr && c !== tc && Math.abs(r - tr) + Math.abs(c - tc) > 2) break;
+      const tries = Math.abs(tr - r) >= Math.abs(tc - c) ? [[Math.sign(tr - r), 0], [0, Math.sign(tc - c)]] : [[0, Math.sign(tc - c)], [Math.sign(tr - r), 0]];
+      if (!tries.some(([a, b]) => (a || b) && step(a, b, a ? (a < 0 ? 1 : 2) : b > 0 ? 4 : 8))) break;
+    }
+    paint();
+  }
+  svg.addEventListener('pointerdown', e => { drag = true; svg.setPointerCapture(e.pointerId); toward(e); });
+  svg.addEventListener('pointermove', e => { if (drag) toward(e); });
+  ['pointerup', 'pointercancel'].forEach(k => svg.addEventListener(k, () => drag = false));
+  svg.addEventListener('keydown', e => { const m = DIR[e.key]; if (m) { e.preventDefault(); step(...m); paint(); } });
+  $('hint').onclick = () => { roads.querySelector('.way')?.remove(); el('path', { class: 'way', d: 'M' + route(d).map(([r, c]) => at(c) + ' ' + at(r)).join('L'), fill: 'none', stroke: '#e8743b', 'stroke-width': 7, 'stroke-dasharray': '2 15', 'stroke-linecap': 'round' }, roads); };
+  paint();
+}
+
+function drawSearch(d, p) {
+  const N = d.grid.length, C = 56, svg = el('svg', { viewBox: `-4 -4 ${N * C + 8} ${N * C + 8}` }, p);
+  el('rect', { x: 0, y: 0, width: N * C, height: N * C, rx: 16, fill: '#fff', stroke: '#1f2a44', 'stroke-width': 4 }, svg);
+  const marks = el('g', {}, svg);
+  d.grid.forEach((row, r) => [...row].forEach((ch, c) => { el('text', { x: c * C + C / 2, y: r * C + C / 2 + 11, 'text-anchor': 'middle', 'font-size': 32, 'font-weight': 700, 'font-family': 'Andika, sans-serif', fill: '#1f2a44' }, svg).textContent = ch; }));
+  return { svg, marks, N, C };
+}
+function wordList(d, p) {
+  const ul = document.createElement('ul'); ul.className = 'words';
+  d.words.forEach(([w]) => { const li = document.createElement('li'); li.textContent = w; ul.appendChild(li); });
+  p.appendChild(ul); return ul;
+}
+function playSearch(d) {
+  const { svg, marks, N, C } = drawSearch(d, $('play')), ul = wordList(d, $('play')), found = new Set(), at = v => v * C + C / 2;
+  svg.setAttribute('tabindex', '0'); svg.setAttribute('role', 'application');
+  svg.setAttribute('aria-label', 'Word search. Drag across a word, or tap its first and last letter. With a keyboard, move with the arrow keys and press Enter on the first and last letter.');
+  const bar = (a, b, color, p, w = 40) => el('path', { d: `M${at(a[1])} ${at(a[0])}L${at(b[1]) + .1} ${at(b[0])}`, stroke: color, 'stroke-width': w, 'stroke-linecap': 'round' }, p);
+  const live = el('g', { opacity: .8 }, marks);
+  let from = null, anchor = null, cur = [0, 0], to = null;
+  const cell = e => { const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse()); return [pt.y, pt.x].map(v => Math.max(0, Math.min(N - 1, Math.floor(v / C)))); };
+  function snap(a, b) {                   // nearest of the 8 straight directions
+    const dr = b[0] - a[0], dc = b[1] - a[1], n = Math.max(Math.abs(dr), Math.abs(dc));
+    if (!n) return a;
+    const oct = Math.round(Math.atan2(dr, dc) / (Math.PI / 4)) * Math.PI / 4, sr = Math.round(Math.sin(oct)), sc = Math.round(Math.cos(oct));
+    let k = n; while (k && (a[0] + sr * k < 0 || a[0] + sr * k >= N || a[1] + sc * k < 0 || a[1] + sc * k >= N)) k--;
+    return [a[0] + sr * k, a[1] + sc * k];
+  }
+  const same = (a, b) => a[0] === b[0] && a[1] === b[1];
+  function attempt(a, b) {
+    live.innerHTML = '';
+    const i = d.words.findIndex(([w, s, t]) => (same(s, a) && same(t, b)) || (same(s, b) && same(t, a)));
+    if (i < 0 || found.has(i)) return false;
+    found.add(i); bar(a, b, '#ffd666', marks); ul.children[i].className = 'hit';
+    if (found.size === d.words.length) win();
+    return true;
+  }
+  function dot(a) { live.innerHTML = ''; bar(a, a, '#dceaf6', live); }
+  svg.addEventListener('pointerdown', e => { from = to = cell(e); svg.setPointerCapture(e.pointerId); if (!anchor) dot(from); });
+  svg.addEventListener('pointermove', e => { if (!from) return; to = snap(from, cell(e)); if (!same(from, to)) { live.innerHTML = ''; bar(from, to, '#dceaf6', live); } });
+  svg.addEventListener('pointerup', () => {
+    if (!from) return;
+    if (!same(from, to)) { attempt(from, to); anchor = null; }
+    else if (anchor && !same(anchor, from)) { if (attempt(anchor, from)) anchor = null; else { anchor = from; dot(from); } }
+    else { anchor = from; dot(from); }
+    from = null;
+  });
+  svg.addEventListener('pointercancel', () => { from = null; live.innerHTML = ''; });
+  svg.addEventListener('keydown', e => {
+    const m = DIR[e.key];
+    if (m) { e.preventDefault(); cur = [cur[0] + m[0], cur[1] + m[1]].map(v => Math.max(0, Math.min(N - 1, v))); dot(cur); if (anchor) bar(anchor, snap(anchor, cur), '#dceaf6', live); }
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (anchor) { attempt(anchor, cur); anchor = null; } else { anchor = cur; dot(cur); } }
+  });
+  $('hint').onclick = () => { const i = d.words.findIndex((w, k) => !found.has(k)); if (i >= 0) { live.innerHTML = ''; bar(d.words[i][1], d.words[i][1], '#f4b08c', live, 46); $('win').textContent = `${d.words[i][0]} starts here.`; } };
+}
+
+function drawCount(d, p) {
+  const svg = el('svg', { viewBox: '0 0 600 400', role: 'img', 'aria-label': 'A snowy yard full of things to count' }, p);
+  el('rect', { x: 2, y: 2, width: 596, height: 396, rx: 18, fill: '#eaf3fa', stroke: '#1f2a44', 'stroke-width': 4 }, svg);
+  d.put.forEach(([n, x, y, r]) => icon(n, x, y, 74, svg, r));
+}
+function playCount(d) {
+  drawCount(d, $('play'));
+  const box = document.createElement('div'); box.className = 'qs'; $('play').appendChild(box);
+  let left = Object.keys(d.q).length;
+  for (const [name, n] of Object.entries(d.q)) {
+    const row = document.createElement('div'); row.className = 'q'; box.appendChild(row);
+    icon(name, 20, 20, 40, el('svg', { viewBox: '0 0 40 40', 'aria-hidden': 'true' }, row));
+    const set = document.createElement('div'); row.appendChild(set);
+    for (let k = 1; k <= 10; k++) {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = k; b.setAttribute('aria-label', `${k}, ${name}`);
+      b.onclick = () => {
+        if (set.dataset.ok) return;
+        if (k === n) { set.dataset.ok = 1; b.className = 'yes'; [...set.children].forEach(o => { if (o !== b) o.className = 'off'; }); $('win').textContent = ''; if (!--left) win(); }
+        else { b.className = 'off'; $('win').textContent = 'Not quite. Point to each one and count again.'; }
+      };
+      set.appendChild(b);
+    }
+  }
+}
+
+function printDoor() {
+  const d = current, box = $('printable'); box.innerHTML = '';
+  const put = (t, s, c) => { const x = document.createElement(t); x.textContent = s; if (c) x.className = c; box.appendChild(x); };
+  put('h2', d.title); put('p', d.t === 'count' ? 'Count each kind, then write the number.' : d.ask);
+  if (d.t === 'maze') { const m = drawMaze(d, box); icon(d.a, 30, 30, 46, m.svg); }
+  else if (d.t === 'search') { drawSearch(d, box); wordList(d, box); }
+  else {
+    drawCount(d, box);
+    for (const name of Object.keys(d.q)) { const r = document.createElement('div'); r.className = 'q'; box.appendChild(r); icon(name, 20, 20, 40, el('svg', { viewBox: '0 0 40 40' }, r)); r.append('How many?  ________'); }
+  }
+  put('p', 'Cobble & Crane   cobbleandcrane.github.io/countdown', 'foot');
+  window.print();
+}
+document.querySelectorAll('.door').forEach(b => b.addEventListener('click', () => tap(+b.dataset.n, b)));
+$('warmbtn').addEventListener('click', () => show(0));
+$('close').addEventListener('click', () => $('bay').close());
+$('bay').addEventListener('click', e => { if (e.target === $('bay')) $('bay').close(); });
+$('again').addEventListener('click', () => show(last));
+$('print').addEventListener('click', printDoor);
+$('share').addEventListener('click', async () => {
+  const url = location.origin + location.pathname, say = t => { $('share').textContent = t; setTimeout(() => $('share').textContent = 'Share the garage', 2500); };
+  try { if (navigator.share) await navigator.share({ title: document.title, url }); else { await navigator.clipboard.writeText(url); say('Link copied'); } } catch (e) {}
+});
+function fromHash() { const m = location.hash.match(/^#door-(\d+)$/); if (m && +m[1] >= 1 && +m[1] <= 24) { const b = document.querySelector(`.door[data-n="${+m[1]}"]`); b.scrollIntoView({ block: 'center' }); tap(+m[1], b); } }
+addEventListener('hashchange', fromHash);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
+refresh(); fromHash();
+</script>
+<footer>
+<div class="cobbles" aria-hidden="true"></div>
+<div class="wrap">
+<div><a class="mark" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="#1f2a44" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 37V9M17 37V9M12 33l5-5M12 27l5-5M12 21l5-5M12 15l5-5"/><path d="M5 9h31M14.5 9V3L5 9M14.5 3L36 9"/>
+<path d="M31 9v13"/></g><rect x="27.5" y="22" width="7" height="5" rx="1.5" fill="#e8743b" stroke="#1f2a44" stroke-width="2"/></svg><span>Cobble <i>&amp;</i> Crane</span></a>
+<p>Printable activities for little truck fans. Print at home, as many times as you like.</p></div>
+<div><h4>Find us</h4><ul><li><a href="https://www.etsy.com/shop/CobbleandCrane" rel="noopener">Etsy</a></li><li><a href="https://www.pinterest.com/cobblecrane/" rel="noopener">Pinterest</a></li><li><a href="https://www.instagram.com/cobblecrane/" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@cobblecrane" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@CobbleCrane" rel="noopener">YouTube</a></li></ul></div>
+<div><h4>Around here</h4><ul><li><a href="countdown.html">Christmas puzzles</a></li><li><a href="./#shop">All packs</a></li><li><a href="free.html">Free sampler</a></li>
+<li><a href="guides.html">Guides</a></li><li><a href="homeschool.html">Homeschool rules by state</a></li><li><a href="./#books">Activity books</a></li><li><a href="./#how">How printables work</a></li></ul></div>
+<p class="fine">&copy; 2026 Cobble &amp; Crane. Printables are sold and delivered through Etsy; activity books by Oriel Hatch are sold on Amazon.</p>
+</div>
+</footer>
+<script>
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold: .18});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.filters button').forEach(o => o.setAttribute('aria-pressed', o === b));
+  const f = b.dataset.f;
+  document.querySelectorAll('#grid .card').forEach(c => c.hidden = f !== 'all' && !c.dataset.tags.split(' ').includes(f));
+}));
+</script>
+</body>
+</html>
