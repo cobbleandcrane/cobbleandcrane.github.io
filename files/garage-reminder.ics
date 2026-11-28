@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cobble and Crane//Garage//EN
+BEGIN:VEVENT
+UID:garage-2026@cobbleandcrane.github.io
+DTSTAMP:20261128T000000Z
+DTSTART:20261201T070000
+DURATION:PT10M
+RRULE:FREQ=DAILY;COUNT=24
+SUMMARY:Open today's garage door
+DESCRIPTION:A new Christmas puzzle: https://cobbleandcrane.github.io/countdown.html
+URL:https://cobbleandcrane.github.io/countdown.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Open today's garage door
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
