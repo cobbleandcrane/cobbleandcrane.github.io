@@ -136,8 +136,8 @@ h2 { font-size: clamp(36px, 4.6vw, 58px); }
 
 /* books */
 .books { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
-.shelf { display: flex; gap: 26px; justify-content: center; align-items: end; padding-bottom: 22px; border-bottom: 10px solid var(--ink); border-radius: 2px; }
-.shelf a { width: 44%; transition: transform .25s; }
+.shelf { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; align-items: end; padding-bottom: 22px; border-bottom: 10px solid var(--ink); border-radius: 2px; }
+.shelf a { transition: transform .25s; }
 .shelf a:hover { transform: translateY(-8px) rotate(-1.5deg); }
 .shelf img { border-radius: 4px 10px 10px 4px; box-shadow: -6px 10px 24px -10px rgba(31,42,68,.6); }
 

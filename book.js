@@ -6,10 +6,10 @@ const ICONS={"dump":{"label":"dump truck"},"bucket":{"label":"bucket truck"},"mi
 const Book = (() => {
   const W = 740, H = 960, INK = '#1b1b1b', SOFT = '#8a8a8a', GUIDE = '#c9c9c9';
   const THEMES = {
-    road: { label: 'Road Crew', title: 'Road Crew Book', member: 'Road Crew member', hero: ['dump', 'mixer', 'digger', 'bucket', 'roller'], items: ['cone', 'stop', 'light', 'house', 'dump', 'mixer', 'digger'], drivers: ['dump', 'mixer', 'digger', 'bucket', 'roller'], goal: ['house', 'cone', 'stop'], dots: ['truck', 'house', 'stopsign', 'star'], words: ['TRUCK', 'CONE', 'ROAD', 'STOP', 'DIG', 'DUMP', 'LOAD', 'SIGN', 'CREW', 'PAVE'], draw: 'Draw the road you would build.' },
-    garden: { label: 'Garden', title: 'Garden Book', member: 'Garden Helper', hero: ['bee', 'butterfly', 'ladybug', 'snail'], items: ['flower', 'bee', 'butterfly', 'ladybug', 'snail', 'gardensun', 'tree'], drivers: ['bee', 'butterfly', 'ladybug', 'snail'], goal: ['flower', 'tree'], dots: ['tulip', 'leaf', 'house', 'star'], words: ['BEE', 'BUG', 'SEED', 'LEAF', 'ROOT', 'SUN', 'RAIN', 'PLANT', 'GROW', 'BUD'], draw: 'Draw the garden you would plant.' },
-    snow: { label: 'Snow Day', title: 'Snow Day Book', member: 'Snow Day Helper', hero: ['plow', 'snowman', 'sled', 'mitten'], items: ['flake', 'mitten', 'hat', 'mug', 'sled', 'pine', 'snowman'], drivers: ['plow'], goal: ['house', 'pine', 'snowman'], dots: ['mitten', 'hat', 'pine', 'star'], words: ['SNOW', 'ICE', 'SLED', 'HAT', 'PLOW', 'COLD', 'MUG', 'BOOT', 'PINE', 'COCOA'], draw: 'Draw the best snow day ever.' },
-    xmas: { label: 'Christmas', title: 'Christmas Book', member: 'Christmas Helper', hero: ['treetruck', 'xtree', 'ginger', 'gift'], items: ['gift', 'cane', 'stocking', 'ornament', 'bell', 'star', 'ginger', 'xtree'], drivers: ['treetruck', 'ginger'], goal: ['house', 'bell', 'stocking'], dots: ['star', 'stocking', 'pine', 'house'], words: ['TREE', 'STAR', 'BELL', 'GIFT', 'SLED', 'JOY', 'CANDY', 'SNOW', 'COOKIE', 'RED'], draw: 'Draw what you hope for this Christmas.' },
+    road: { label: 'Road Crew', title: 'Road Crew Book', member: 'Road Crew member', hero: ['dump', 'mixer', 'digger', 'bucket', 'roller'], items: ['cone', 'stop', 'light', 'house', 'dump', 'mixer', 'digger'], drivers: ['dump', 'mixer', 'digger', 'bucket', 'roller'], goal: ['house', 'cone', 'stop'], dots: ['truck', 'house', 'stopsign', 'star'], words: ['TRUCK', 'CONE', 'ROAD', 'STOP', 'DIG', 'DUMP', 'LOAD', 'SIGN', 'CREW', 'PAVE'], draw: 'Draw the road you would build.', bingo: ['dump', 'bucket', 'mixer', 'digger', 'roller', 'cone', 'light', 'stop', 'house', 'tree'] },
+    garden: { label: 'Garden', title: 'Garden Book', member: 'Garden Helper', hero: ['bee', 'butterfly', 'ladybug', 'snail'], items: ['flower', 'bee', 'butterfly', 'ladybug', 'snail', 'gardensun', 'tree'], drivers: ['bee', 'butterfly', 'ladybug', 'snail'], goal: ['flower', 'tree'], dots: ['tulip', 'leaf', 'house', 'star'], words: ['BEE', 'BUG', 'SEED', 'LEAF', 'ROOT', 'SUN', 'RAIN', 'PLANT', 'GROW', 'BUD'], draw: 'Draw the garden you would plant.', bingo: ['bee', 'flower', 'ladybug', 'butterfly', 'snail', 'gardensun', 'tree', 'house', 'star'] },
+    snow: { label: 'Snow Day', title: 'Snow Day Book', member: 'Snow Day Helper', hero: ['plow', 'snowman', 'sled', 'mitten'], items: ['flake', 'mitten', 'hat', 'mug', 'sled', 'pine', 'snowman'], drivers: ['plow'], goal: ['house', 'pine', 'snowman'], dots: ['mitten', 'hat', 'pine', 'star'], words: ['SNOW', 'ICE', 'SLED', 'HAT', 'PLOW', 'COLD', 'MUG', 'BOOT', 'PINE', 'COCOA'], draw: 'Draw the best snow day ever.', bingo: ['plow', 'snowman', 'flake', 'mitten', 'hat', 'sled', 'mug', 'pine', 'house', 'star'] },
+    xmas: { label: 'Christmas', title: 'Christmas Book', member: 'Christmas Helper', hero: ['treetruck', 'xtree', 'ginger', 'gift'], items: ['gift', 'cane', 'stocking', 'ornament', 'bell', 'star', 'ginger', 'xtree'], drivers: ['treetruck', 'ginger'], goal: ['house', 'bell', 'stocking'], dots: ['star', 'stocking', 'pine', 'house'], words: ['TREE', 'STAR', 'BELL', 'GIFT', 'SLED', 'JOY', 'CANDY', 'SNOW', 'COOKIE', 'RED'], draw: 'Draw what you hope for this Christmas.', bingo: ['xtree', 'star', 'bell', 'gift', 'stocking', 'cane', 'ornament', 'ginger', 'snowman', 'flake', 'mitten', 'hat', 'sled', 'mug', 'pine', 'treetruck'], extra: [[1, 'santa'], [5, 'countdown']] },
   };
   const LEVELS = { 1: 'Ages 2 to 3', 2: 'Age 4', 3: 'Ages 5 to 6' };
   // page order by level; the second half repeats a kind with fresh random content
@@ -18,6 +18,9 @@ const Book = (() => {
     2: ['trace', 'letter', 'maze', 'count', 'roads', 'hunt', 'pattern', 'color', 'dots', 'numbers', 'ispy', 'scissors', 'search', 'odd', 'namecut', 'maze', 'draw', 'pattern', 'count', 'dots'],
     3: ['trace', 'maze', 'search', 'letter', 'count', 'dots', 'pattern', 'hunt', 'namecut', 'numbers', 'ispy', 'color', 'roads', 'odd', 'scissors', 'maze', 'draw', 'search', 'pattern', 'count'],
   };
+
+  // the level's order with bingo for everyone and any pages only this theme has
+  function kindsFor(theme, level) { const k = ORDER[level].slice(); k.splice(level === 1 ? 10 : 8, 0, 'bingo'); for (const [at, kind] of theme.extra || []) k.splice(at, 0, kind); return k; }
 
   // ---- helpers
   function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
@@ -256,6 +259,30 @@ const Book = (() => {
     },
   };
 
+  Object.assign(P, {
+    bingo(c, r) {
+      const n = c.level === 3 && c.theme.bingo.length >= 16 ? 4 : 3, cells = shuffle(r, c.theme.bingo).slice(0, n * n), s = 600 / n, x0 = 70, y0 = 170; let b = '';
+      cells.forEach((k, i) => { const x = x0 + (i % n) * s, y = y0 + Math.floor(i / n) * s, art = s * 0.62; b += box(x, y, s, s, { r: 0, sw: 3.5 }) + use(k, x + (s - art) / 2, y + s * 0.09, art) + text(x + s / 2, y + s * 0.9, label(k), roomy(label(k), n === 4 ? 19 : 25, s - 12), { w: 700 }); });
+      return { title: 'Look-Around Bingo', instr: `Find it at home, outside or in a book, then color the box. Get ${n === 4 ? 'four' : 'three'} in a row!`, body: b, cells };
+    },
+    santa(c) {
+      let b = use('treetruck', 56, 118, 120) + use('star', 590, 120, 84) + text(60, 290, 'Dear Santa,', 40, { a: 'start', w: 700 }), y = 360;
+      if (c.level === 3) { for (const [t, rows] of [['This year I am proud that I', 2], ['I would love', 2], ['Thank you for', 1]]) { b += text(60, y, t, 27, { a: 'start' }); y += 14; for (let i = 0; i < rows; i++) { y += 50; b += line(60, y, 680, y, 2); } y += 46; } }
+      else b += text(60, y, 'I would love:', 27, { a: 'start' }) + box(60, y + 18, 620, 300, { r: 20 }) + text(370, y + 350, 'Draw it here, or cut pictures from a catalog.', 19, { f: '#666' });
+      const L = layout(c.trace), size = Math.min(62, 480 / L.width), base = 866;
+      b += text(60, base, 'Love,', 34, { a: 'start', w: 700 }) + guides(170, 690, base, size) + ghost(c.trace, 186, base, size, { sw: 3.5, dash: '8 6' });
+      return { title: 'My Letter to Santa', instr: 'Draw or write what you hope for. Trace your name at the end.', body: b };
+    },
+    countdown(c) {
+      const per = 5, pts = []; let b = '';
+      for (let i = 0; i < 24; i++) { const row = Math.floor(i / per), col = row % 2 ? per - 1 - (i % per) : i % per; pts.push([100 + col * 135, 200 + row * 150]); }
+      const road = poly(pts);
+      b += `<path d="${road}" fill="none" stroke="${INK}" stroke-width="30" stroke-linejoin="round"/><path d="${road}" fill="none" stroke="#fff" stroke-width="24" stroke-linejoin="round"/><path d="${road}" fill="none" stroke="${SOFT}" stroke-width="3" stroke-dasharray="12 10"/>`;
+      pts.forEach(([x, y], i) => { b += box(x - 12, y - 58, 24, 18, { r: 3, sw: 3.5, fill: '#fff' }) + `<circle cx="${x}" cy="${y}" r="42" fill="#fff" stroke="${INK}" stroke-width="3.5"/>` + text(x, y + 13, i + 1, 36, { w: 700 }); });
+      return { title: 'Road to Christmas', instr: 'Color one ornament each day, December 1 to 24.', body: b + use('xtree', 585, 730, 125, 140), n: pts.length };
+    },
+  });
+
   const SHAPES = {
     house: { name: 'house', p: [[.1, .45], [.5, .05], [.9, .45], [.9, .95], [.62, .95], [.62, .65], [.38, .65], [.38, .95], [.1, .95]] },
     stopsign: { name: 'stop sign', p: [0, 1, 2, 3, 4, 5, 6, 7].map(i => { const t = (i * 45 - 112.5) * Math.PI / 180; return [.5 + .46 * Math.cos(t), .5 + .46 * Math.sin(t)]; }), extra: (x, y, s) => text(x + s / 2, y + s * .56, 'STOP', 90, { w: 700, f: SOFT }) },
@@ -333,10 +360,10 @@ const Book = (() => {
   function inside(c, kind, slot, swap = 0) { const r = rng(hash(`${c.number}|${c.key}|${c.level}|${kind}|${slot}|${swap}`)); const p = P[kind](c, r); return { ...p, svg: sheet(p, c) }; }
   function make(o) {
     const c = context(o); if (!c.trace) return null;
-    const kinds = ORDER[c.level].slice(0, Math.max(4, (o.pages || 12) - 2)), swaps = o.swaps || {};
+    const kinds = kindsFor(c.theme, c.level).slice(0, Math.max(4, (o.pages || 12) - 2)), swaps = o.swaps || {};
     return { c, pages: [{ kind: 'cover', title: 'Cover', svg: cover(c) }, ...kinds.map((k, i) => ({ kind: k, slot: i, ...inside(c, k, i, swaps[i] || 0) })), { kind: 'certificate', title: 'Certificate', svg: certificate(c) }] };
   }
-  return { make, inside, context, cleanName, THEMES, LEVELS, ORDER };
+  return { make, inside, context, cleanName, kindsFor, THEMES, LEVELS, ORDER };
 })();
 if (typeof module !== 'undefined') module.exports = Book;
 
