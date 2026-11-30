@@ -413,13 +413,27 @@ if (typeof module !== 'undefined') module.exports = Book;
     note();
   });
   function fill() { $('printbook').innerHTML = state.book.pages.filter(p => !state.out.has(key(p))).map(p => `<div class="leaf">${p.svg}</div>`).join(''); }
-  addEventListener('beforeprint', fill);
+  // a set for a class: the same book number for every name, so everyone has the same pages
+  const NAME_PAGES = ['trace', 'letter', 'hunt', 'namecut'], roster = () => [...new Set($('names').value.split(/[\n,;]+/).map(n => Book.cleanName(n)).filter(n => n.trace).map(n => n.show))].slice(0, 30);
+  function classPages() {
+    const only = $('onlyname').checked;
+    return roster().flatMap(name => Book.make({ ...order(), name, ...(only ? { pages: 20, swaps: {} } : {}) }).pages.filter(p => only ? NAME_PAGES.includes(p.kind) : !state.out.has(key(p))));
+  }
+  function countClass() { const n = roster().length; $('setnote').textContent = n ? `${n} name${n === 1 ? '' : 's'}, ${classPages().length} pages.` : 'One name on each line. They stay on this page too.'; }
+  $('names').addEventListener('input', countClass); $('onlyname').addEventListener('change', countClass);
+  $('printset').addEventListener('click', async () => {
+    if (!roster().length) { $('setnote').textContent = 'Type or paste at least one name first.'; $('names').focus(); return; }
+    if (document.fonts) await document.fonts.ready;
+    state.set = true; window.print();
+  });
+  addEventListener('beforeprint', () => { if (state.set) $('printbook').innerHTML = classPages().map(p => `<div class="leaf">${p.svg}</div>`).join(''); else fill(); });
+  addEventListener('afterprint', () => { state.set = false; });
   form.addEventListener('submit', async ev => {
     ev.preventDefault(); clearTimeout(t); draw(false);
     if (!who.value.trim()) { status.textContent = "Type your child's name first, so the book is theirs."; who.focus(); return; }
     if (!state.book || !Book.make(order())) return;
     if (document.fonts) await document.fonts.ready;
-    fill(); window.print();
+    window.print();
   });
   $('share').addEventListener('click', async () => {
     const u = `${location.origin}${location.pathname}?t=${val('theme')}&l=${val('level')}&p=${val('pages')}&n=${state.number}`;
